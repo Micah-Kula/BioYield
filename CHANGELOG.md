@@ -3,6 +3,20 @@
 
 All notable changes to BioYield Lab are documented in this file.
 
+## v1.2 — Input Validation and Error Handling
+
+### Added
+
+- Input validation for simulation parameters.
+- Error handling for invalid user inputs.
+- Conditional statements to check input values.
+
+### Improved
+
+- Reliability of the interactive bacterial growth simulation.
+- Handling of invalid simulation parameters.
+- Overall usability of the simulator.
+
 ## v1.1 — Interactive Bacterial Growth Simulation
 
 ### Added
