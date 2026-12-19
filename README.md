@@ -11,14 +11,16 @@ The project begins with basic bacterial growth modelling and will gradually expa
 
 ## Current Version
 
-### v1.1 — Interactive Bacterial Growth Simulation
+### v1.2 — Input Validation and Error Handling
 
-This version builds on the initial exponential growth model by introducing interactive user inputs and reusable Python functions, allowing users to simulate different bacterial growth scenarios.
+This version improves the reliability of the interactive bacterial growth simulation by introducing input validation and error handling for simulation parameters.
 
 ### Features
 
 - Interactive inputs for initial population, doubling time, and growth duration.
 - Reusable Python functions.
+- Input validation.
+- Error handling for invalid user inputs.
 - Exponential bacterial growth calculations.
 - Final population calculations.
 - Population increase calculations.
@@ -44,8 +46,10 @@ The current model assumes ideal exponential growth conditions and does not accou
 | V7 | Production Optimization |
 | V8 | Interactive Web Application |
 | V9 | Scientific Validation |
-## Future Exploration?
-| V10 | Machine Learning Integration |
+
+### Future Exploration
+
+Machine learning integration may be explored to improve simulation efficiency.
 
 ## Technologies
 
@@ -58,7 +62,7 @@ The current model assumes ideal exponential growth conditions and does not accou
 1. Download `BioYield.ipynb`.
 2. Open the notebook in Jupyter Notebook or VS Code with Jupyter support.
 3. Run the notebook cells in order.
-4. Enter the requested simulation parameters.
+4. Enter valid values for the requested simulation parameters.
 5. Review the calculated bacterial growth results.
 
 ## Version History
