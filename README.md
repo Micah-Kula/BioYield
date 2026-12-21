@@ -1,4 +1,3 @@
-
 # BioYield Lab
 
 ## Overview
@@ -11,9 +10,9 @@ The project begins with basic bacterial growth modelling and will gradually expa
 
 ## Current Version
 
-### v1.2 — Input Validation and Error Handling
+### v1.3 — Bacterial Growth Visualization
 
-This version improves the reliability of the interactive bacterial growth simulation by introducing input validation and error handling for simulation parameters.
+This version introduces graphical representations of exponential bacterial growth using NumPy and Matplotlib, allowing users to visualize changes in bacterial population over time using linear and logarithmic scales.
 
 ### Features
 
@@ -21,12 +20,16 @@ This version improves the reliability of the interactive bacterial growth simula
 - Reusable Python functions.
 - Input validation.
 - Error handling for invalid user inputs.
+- Validation for NaN and infinite values.
 - Exponential bacterial growth calculations.
 - Final population calculations.
 - Population increase calculations.
 - Growth multiplier calculations.
 - Percentage increase calculations.
+- Number of bacterial doublings.
 - Formatted numerical outputs.
+- Linear-scale bacterial growth visualization.
+- Logarithmic-scale bacterial growth visualization.
 
 ### Scientific Limitations
 
@@ -56,14 +59,17 @@ Machine learning integration may be explored to improve simulation efficiency.
 - Python
 - Jupyter Notebook
 - Visual Studio Code
+- NumPy
+- Matplotlib
 
 ## Getting Started
 
 1. Download `BioYield.ipynb`.
 2. Open the notebook in Jupyter Notebook or VS Code with Jupyter support.
-3. Run the notebook cells in order.
-4. Enter valid values for the requested simulation parameters.
-5. Review the calculated bacterial growth results.
+3. Install NumPy and Matplotlib if they are not already installed.
+4. Run the notebook cells in order.
+5. Enter valid values for the requested simulation parameters.
+6. Review the calculated bacterial growth results and visualizations.
 
 ## Version History
 
