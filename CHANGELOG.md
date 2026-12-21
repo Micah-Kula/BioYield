@@ -3,6 +3,13 @@
 
 All notable changes to BioYield Lab are documented in this file.
 
+## v1.3.1 — Notebook Correction
+
+### Fixed
+
+- Removed unintentionally duplicated notebook cells.
+- Corrected notebook version heading and introductory documentation.
+
 ## v1.3 — Bacterial Growth Visualization
 
 ### Added
