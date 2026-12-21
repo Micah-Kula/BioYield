@@ -10,9 +10,11 @@ The project begins with basic bacterial growth modelling and will gradually expa
 
 ## Current Version
 
-### v1.3 — Bacterial Growth Visualization
+### v1.3.1 — Bacterial Growth Visualization
 
-This version introduces graphical representations of exponential bacterial growth using NumPy and Matplotlib, allowing users to visualize changes in bacterial population over time using linear and logarithmic scales.
+Version 1.3 introduces graphical representations of exponential bacterial growth using NumPy and Matplotlib, allowing users to visualize changes in bacterial population over time using linear and logarithmic scales.
+
+Version 1.3.1 removes duplicated notebook cells without changing simulation functionality.
 
 ### Features
 
@@ -28,8 +30,7 @@ This version introduces graphical representations of exponential bacterial growt
 - Percentage increase calculations.
 - Number of bacterial doublings.
 - Formatted numerical outputs.
-- Linear-scale bacterial growth visualization.
-- Logarithmic-scale bacterial growth visualization.
+- Bacterial growth visualization using linear and logarithmic scales.
 
 ### Scientific Limitations
 
