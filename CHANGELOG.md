@@ -3,6 +3,18 @@
 
 All notable changes to BioYield Lab are documented in this file.
 
+## v1.3 — Bacterial Growth Visualization
+
+### Added
+
+- NumPy and Matplotlib integration.
+- Reusable visualization functions.
+- Bacterial growth visualization using linear and logarithmic scales.
+
+### Improved
+
+- Input validation to reject NaN and infinite values.
+
 ## v1.2 — Input Validation and Error Handling
 
 ### Added
